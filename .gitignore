@@ -1,0 +1,7 @@
+.venv
+*.pdf
+.env
+out/
+qdrant_local/
+__pycache__/
+*.pyc
